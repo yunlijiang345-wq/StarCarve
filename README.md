@@ -14,6 +14,20 @@
 
 这里的“无限”指持续重测、逐级缩小刀幅的思路。真实计算受精度、材料余量和面数限制。我们想验证 AI 能否在复杂形体上持续判断**哪里切、哪里停、下一刀多深**。首版公开了能独立运行的几何工具和一份由 AI 辅助制定、实测调整的切削计划。运行时无需 AI。AI 的独占性尚无实验证明。
 
+## 梁霁月 · 从灰模到三轮细切
+
+| 原画 · 正面参考 | L06 · 定稿灰模 | L07 · 上色与毛发 | L08 · 三轮细切 |
+| :---: | :---: | :---: | :---: |
+| [![梁霁月正面原画](jiyue-reference.png)](jiyue-reference.png) | [![L06 正面灰模](jiyue-L06.png)](jiyue-L06.png) | [![L07 正面上色版](jiyue-L07.png)](jiyue-L07.png) | [![L08 正面细切版](jiyue-L08.png)](jiyue-L08.png) |
+
+点击图片可放大。后三张使用相同的正面机位与灯光。**先比较 L06 和 L07**，脸部几何保持不变，颜色、眉睫和发型已经改变了观感。**再看 L07 和 L08**，从眼下沿颧骨看到下颌，原先宽而硬的转折被分散到更小的切面上。鼻翼旁仍有明显折痕。
+
+三轮后，头颈、眼睛和耳朵这五个基础部件合计从 13,780 增至 379,784 个三角面，19 个标志点未移动。侧面轮廓的最大偏差从 3.14 增至 3.81 像素。保住离散的点，仍可能改变点之间的轮廓。
+
+*Liang Jiyue · Reference, locked clay geometry, color and hair, then three cutting passes. These stills document a separate portrait prototype. The public Python demo reproduces the geometric principle, not the complete portrait workflow.*
+
+本案例来自[早期肖像试验](METHOD.md#早期肖像试验的边界)。四张图仅供案例展示，未随代码授予 GPL 许可。原始三维工程、贴图与毛发数据未公开。
+
 ## 三步试跑
 
 使用 Python 3.10 或更高版本，只依赖标准库。下载源码并进入解压后的目录，依次执行下面三条命令。
@@ -63,4 +77,4 @@ Run the three commands above with Python 3.10+ in a fresh directory containing t
 
 - 项目发起与方法构想 · 姜晋 [@yunlijiang345-wq](https://github.com/yunlijiang345-wq)
 - 算法实现、参数实验、测试与文档协作 · 群星（OpenAI Codex）
-- 本仓库按 [GNU GPL v3 或更高版本](LICENSE) 发布。示例几何由代码生成。人像原稿、私人模型和完整制作工程未随本版发布。
+- 代码和程序生成的器形示例按 [GNU GPL v3 或更高版本](LICENSE) 发布。梁霁月四张案例图仅作展示。The four portrait images are excluded from the code license.
