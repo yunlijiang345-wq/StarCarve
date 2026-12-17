@@ -2,6 +2,8 @@
 
 **[v0.1.0](https://github.com/yunlijiang345-wq/StarCarve/releases/tag/v0.1.0) · Progressive facet carving for 3D sculpture**
 
+**[梁霁月 L10 · 下巴显尖，第一刀该落在哪里？](CASE-L10.md)** · [离线互动页](StarCarve-L10.html)　**非最终成品，静待后续补充。**
+
 **[梁霁月 L09 · 成片与复盘](CASE-L09.md)** · [L06–L08](#梁霁月--从灰模到三轮细切) · [方法笔记](METHOD.md) · [English](#english) · [Python 源码](starcarve.py) · [GPL v3 or later](LICENSE)
 
 如果石雕的每一刀都能量出来，能不能保住指定的棱线，让其他地方逐渐接近曲面？StarCarve 把这件事拆成可以复查的几步。量出相邻面的转角，锁定不能动的部分，削去少量材料，再对切完的表面重新测量。
@@ -41,6 +43,18 @@
 
 这次保留了 L08 的几何。文中还对比了两次面颊横纹的成因，以及降噪时如何兼顾皮肤和发丝。L09 是肖像案例编号。公开的 Python 示例仍为 v0.1.0，原始肖像工程、贴图和毛发数据未公开。
 
+## 梁霁月 L10 · 给脸颊补料，保留下巴
+
+**阶段性实验，非最终成品。** 姜晋提出，下巴显尖可能是因为脸颊缺少体量。这一轮锁住下巴，回到 L08，只试下颊。
+
+女娲捏土造人，哪里薄了还能添。米开朗琪罗面对石料，要想好每刀留下多少。群星（AI）把这两种思路接起来，在副本上补出三档厚度，再按同一组限深面切回去。
+
+[![L10 侧光灰模。原模、中料毛坯、三刀与最终候选的三角网格](jiyue-L10-process.png)](CASE-L10.md)
+
+**[读图文教程](CASE-L10.md)**　·　[下载单文件互动页，保存后双击打开](https://github.com/yunlijiang345-wq/StarCarve/raw/refs/heads/main/StarCarve-L10.html)　·　[复算 72 行轮廓](check_l10.py)　·　[局部计算小实验](bench_l10.py)
+
+人的手感帮助判断哪里缺肉。AI 和程序的优势在于把同一判断反复试切，逐点核对，局部计算还能省去无关的遍历。中料 B3 的终面与一次直接位移完全一致，换个机位后轮廓比较也会反转。教程保留了这些结果。最终版将继续复核造型、人工介入和整套流程的计算成本。公开 Python 器形示例仍为 v0.1.0。
+
 ## 三步试跑
 
 使用 Python 3.10 或更高版本，只依赖标准库。下载源码并进入解压后的目录，依次执行下面三条命令。
@@ -79,6 +93,8 @@ python starcarve.py --input sample.obj --plan my-plan.json --out trial
 详见 [方法与限制](METHOD.md)，包括凸棱、凹槽、肖像实验中出现的轮廓偏移，以及如何比较 AI 与手工方案。
 
 ## English
+
+[Liang Jiyue L10 · Work in progress](CASE-L10.md#english) — A cheek-volume study with three stock levels, a direct-displacement control, an offline viewer and a small timing experiment.
 
 [Liang Jiyue L09 · Final renders and production notes](CASE-L09.md#english) — A matched-light test on the same carved mesh, with a profile check and a fix for stretched skin texture near the ear.
 

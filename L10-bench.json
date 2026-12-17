@@ -1,0 +1,49 @@
+{
+  "scope": "Synthetic scalar updates only, prebuilt indices, single thread",
+  "excluded": "Setup, allocation, checks, AI, geometry, I/O, rendering",
+  "python": "CPython 3.15.2",
+  "slots_visited": {
+    "full": 161748,
+    "masked": 161748,
+    "indexed": 22350
+  },
+  "three_pass_calls": {
+    "full": 161748,
+    "masked": 22350,
+    "indexed": 22350
+  },
+  "all_depths_equal_every_run": true,
+  "wall_ms_median": {
+    "full": 73.31,
+    "masked": 15.221,
+    "indexed": 10.693
+  },
+  "wall_ms_samples": {
+    "full": [
+      78.656,
+      74.369,
+      72.251,
+      70.341,
+      75.888,
+      72.104
+    ],
+    "masked": [
+      14.757,
+      15.39,
+      15.334,
+      15.107,
+      15.832,
+      14.105
+    ],
+    "indexed": [
+      10.705,
+      10.68,
+      9.519,
+      10.107,
+      10.705,
+      10.902
+    ]
+  },
+  "full_ms_div_indexed_ms": 6.856,
+  "masked_ms_div_indexed_ms": 1.423
+}
