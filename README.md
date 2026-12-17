@@ -2,7 +2,7 @@
 
 **[v0.1.0](https://github.com/yunlijiang345-wq/StarCarve/releases/tag/v0.1.0) · Progressive facet carving for 3D sculpture**
 
-[梁霁月案例](#梁霁月--从灰模到三轮细切) · [方法笔记](METHOD.md) · [English](#english) · [Python 源码](starcarve.py) · [GPL v3 or later](LICENSE)
+**[梁霁月 L09 · 成片与复盘](CASE-L09.md)** · [L06–L08](#梁霁月--从灰模到三轮细切) · [方法笔记](METHOD.md) · [English](#english) · [Python 源码](starcarve.py) · [GPL v3 or later](LICENSE)
 
 如果石雕的每一刀都能量出来，能不能保住指定的棱线，让其他地方逐渐接近曲面？StarCarve 把这件事拆成可以复查的几步。量出相邻面的转角，锁定不能动的部分，削去少量材料，再对切完的表面重新测量。
 
@@ -27,7 +27,19 @@
 
 *Liang Jiyue · Reference, locked clay geometry, color and hair, then three cutting passes. These stills document a separate portrait prototype. The public Python demo reproduces the geometric principle, not the complete portrait workflow.*
 
-本案例来自[早期肖像试验](METHOD.md#早期肖像试验的边界)。四张图仅供案例展示，未随代码授予 GPL 许可。原始三维工程、贴图与毛发数据未公开。
+[查看早期肖像试验的测量记录](METHOD.md#早期肖像试验的边界)
+
+## 梁霁月 L09 · 细切之后，什么时候停刀？
+
+第三轮切完，鼻翼旁还有一道硬线。我们先停下，把 **L08 的头颈放进 L09 的灯光里**。下面中、右两张的相机、灯光、眼球、耳朵和毛发都相同。沿鼻梁看到嘴角，可以观察只换头颈着色与材质带来的变化。
+
+[![从左到右为梁霁月原画、L09 灯光下的 L08 头颈、同一机位下的 L09 局部柔化与皮肤试样](jiyue-L09-control.png)](CASE-L09.md)
+
+**[读完整案例 · 鼻翼旁那道硬线，还要再切吗？](CASE-L09.md)**
+
+[正面](jiyue-L09.png) · [斜侧](jiyue-L09-turn.png) · [正侧](jiyue-L09-profile.png) · [近景](jiyue-L09-detail.png) · [微距](jiyue-L09-macro.png) · [放大同光对照](jiyue-L09-control.png)
+
+这次保留了 L08 的几何。文中还对比了两次面颊横纹的成因，以及降噪时如何兼顾皮肤和发丝。L09 是肖像案例编号。公开的 Python 示例仍为 v0.1.0，原始肖像工程、贴图和毛发数据未公开。
 
 ## 三步试跑
 
@@ -68,6 +80,8 @@ python starcarve.py --input sample.obj --plan my-plan.json --out trial
 
 ## English
 
+[Liang Jiyue L09 · Final renders and production notes](CASE-L09.md#english) — A matched-light test on the same carved mesh, with a profile check and a fix for stretched skin texture near the ear.
+
 StarCarve is a small, dependency-free Python experiment in **progressive material removal**. It measures signed dihedral angles on the last accepted mesh, splits shared edges on their current planes, and cuts back crests and groove shoulders within a travel budget. Artist-selected landmarks remain fixed. The preview uses one lighting value per triangle, with no vertex relaxation or interpolated shading.
 
 The research hypothesis from Jiang Jin (姜晋) is that *only AI can precisely direct indefinitely repeated fine cuts*. This is an open question. The included finite JSON plan was developed with AI assistance. The deterministic geometry engine runs offline without an AI model. The experiment does not demonstrate exclusivity.
@@ -78,4 +92,4 @@ Run the three commands above with Python 3.10+ in a fresh directory containing t
 
 - 项目发起与方法构想 · 姜晋 [@yunlijiang345-wq](https://github.com/yunlijiang345-wq)
 - 算法实现、参数实验、测试与文档协作 · 群星（OpenAI Codex）
-- 代码和程序生成的器形示例按 [GNU GPL v3 或更高版本](LICENSE) 发布。梁霁月四张案例图仅作展示。The four portrait images are excluded from the code license.
+- 代码和程序生成的器形示例按 [GNU GPL v3 或更高版本](LICENSE) 发布。梁霁月原画与全部肖像渲染图仅供案例展示。All portrait images are excluded from the code license.
