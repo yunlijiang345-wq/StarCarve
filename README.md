@@ -1,7 +1,8 @@
 # StarCarve · 群星琢石
 
-**v0.1.0 · Progressive facet carving for 3D sculpture**  
-[中文方法笔记](METHOD.md) · [English](#english) · [Python 源码](starcarve.py) · [GPL v3 or later](LICENSE)
+**[v0.1.0](https://github.com/yunlijiang345-wq/StarCarve/releases/tag/v0.1.0) · Progressive facet carving for 3D sculpture**
+
+[梁霁月案例](#梁霁月--从灰模到三轮细切) · [方法笔记](METHOD.md) · [English](#english) · [Python 源码](starcarve.py) · [GPL v3 or later](LICENSE)
 
 如果石雕的每一刀都能量出来，能不能保住指定的棱线，让其他地方逐渐接近曲面？StarCarve 把这件事拆成可以复查的几步。量出相邻面的转角，锁定不能动的部分，削去少量材料，再对切完的表面重新测量。
 
@@ -16,9 +17,9 @@
 
 ## 梁霁月 · 从灰模到三轮细切
 
-| 原画 · 正面参考 | L06 · 定稿灰模 | L07 · 上色与毛发 | L08 · 三轮细切 |
+| 正面原画 | L06 灰模 | L07 上色 | L08 细切 |
 | :---: | :---: | :---: | :---: |
-| [![梁霁月正面原画](jiyue-reference.png)](jiyue-reference.png) | [![L06 正面灰模](jiyue-L06.png)](jiyue-L06.png) | [![L07 正面上色版](jiyue-L07.png)](jiyue-L07.png) | [![L08 正面细切版](jiyue-L08.png)](jiyue-L08.png) |
+| [<img src="jiyue-reference.png" width="240" alt="梁霁月正面原画">](jiyue-reference.png) | [<img src="jiyue-L06.png" width="240" alt="L06 正面灰模">](jiyue-L06.png) | [<img src="jiyue-L07.png" width="240" alt="L07 正面上色版">](jiyue-L07.png) | [<img src="jiyue-L08.png" width="240" alt="L08 正面细切版">](jiyue-L08.png) |
 
 点击图片可放大。后三张使用相同的正面机位与灯光。**先比较 L06 和 L07**，脸部几何保持不变，颜色、眉睫和发型已经改变了观感。**再看 L07 和 L08**，从眼下沿颧骨看到下颌，原先宽而硬的转折被分散到更小的切面上。鼻翼旁仍有明显折痕。
 
