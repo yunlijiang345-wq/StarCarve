@@ -1,6 +1,8 @@
 # 梁霁月 L11–L13　哪一刀应该留给光？
 
-[群星琢石 · 第五期](README.md)　/　[从应龙读起](JOURNEY.md)　/　[下载离线对照册](https://github.com/yunlijiang345-wq/StarCarve/raw/refs/heads/main/StarCarve-V.html)　/　[复算记录](#自己核对一次)　/　[English](#english)
+[群星琢石 · 第五期](README.md)　/　[从应龙读起](JOURNEY.md)　/　[下载离线对照册 ZIP](https://github.com/yunlijiang345-wq/StarCarve/raw/refs/heads/main/StarCarve-Gallery.zip)　/　[复算记录](#自己核对一次)　/　[English](#english)
+
+解压后双击 `StarCarve-V.html` 即可离线看图。可在同一位置划动分界，或切换为并排查看。
 
 **姜晋（姜允礼）** 提出问题、圈出位置、设计修改思路并决定保留什么。**群星（OpenAI Codex）** 依照这些想法设计对照，编写程序，完成建模、检查与本文。静态研究稿，尚待继续制作。
 
