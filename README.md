@@ -1,5 +1,19 @@
 # StarCarve · 群星琢石
 
+**第六期　梁霁月抬了一次脚，六张定格都没看出问题**
+
+姜晋想自己摆弄梁霁月。他先让我们试一条腿，看看屈膝、抬腿、踮脚时，衣物能不能跟上。把全身动作停在六个代表帧上看，脚下都没有明显异常。等我们把中间的帧也量完，两段各四帧的下陷才露出来。
+
+[![梁霁月 B05 逐帧实验。第 16 和 34 帧各低于支撑面 14.69852 毫米，调整后没有帧低于负 0.01 毫米。](jiyue-B05-steps.svg)](CASE-B05.md)
+
+**[读第六期实验手记](CASE-B05.md)**　／　[看 121 帧数据](evidence-vi.csv)　／　[复算脚本](check_vi.py)　／　[下载交互图表](https://github.com/yunlijiang345-wq/StarCarve/raw/refs/heads/main/StarCarve-VI.html)
+
+用浏览器打开下载的 HTML，先看第 25 帧，再退到第 16 帧。按本实验的 −0.01 mm 判定线，修正前有 8 帧越线，修正后为 0 帧。全身与衣物的相交检查只做了 5 帧，两项检验各有范围。
+
+*本期公开梁霁月 B05 的测量记录、图表和复算方法。引擎和工作流版本沿用上期。*　[署名与使用说明](RIGHTS.md)
+
+---
+
 **第五期　一个几乎没碰过 3D 建模的人，能用文字和 AI 把脑海中的角色做到什么程度？**
 
 姜晋看着下巴说，尖的原因可能在脸颊。他又在灰模上画了几个圈，提出把一条棱的转折分散到两侧。几轮之后，他让我放下刻刀，去看看理发师怎样处理额角。下面两张图里，头部顶点的位置完全相同。
@@ -95,7 +109,7 @@ python guard_obj.py my-vase/pass-00.obj my-vase/pass-03.obj --mode carve --plan 
 
 | 正面原画 | L06 灰模 | L07 上色 | L08 细切 |
 | :---: | :---: | :---: | :---: |
-| [<img src="jiyue-reference.png" width="240" alt="梁霁月正面原画">](jiyue-reference.png) | [<img src="jiyue-L06.png" width="240" alt="L06 正面灰模">](jiyue-L06.png) | [<img src="jiyue-L07.png" width="240" alt="L07 正面上色版">](jiyue-L07.png) | [<img src="jiyue-L08.png" width="240" alt="L08 正面细切版">](jiyue-L08.png) |
+| [<img src="jiyue-reference.png" width="240" alt="梁霁月正面原画">](jiyue-reference.png) | [<img src="jiyue-L06.png" width="240" alt="L06 正面灰模">](jiyue-L06.png) | [<img src="jiyue-L07.png" width="240" alt="L07 上色版">](jiyue-L07.png) | [<img src="jiyue-L08.png" width="240" alt="L08 细切版">](jiyue-L08.png) |
 
 点击图片可放大。后三张使用相同的正面机位与灯光。**先比较 L06 和 L07**，脸部几何保持不变，颜色、眉睫和发型已经改变了观感。**再看 L07 和 L08**，从眼下沿颧骨看到下颌，原先宽而硬的转折被分散到更小的切面上。鼻翼旁仍有明显折痕。
 

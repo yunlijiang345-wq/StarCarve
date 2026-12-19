@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="492" viewBox="0 0 1140 492" role="img" aria-labelledby="title desc"><title id="title">梁霁月 · B05 逐帧支撑面测试</title><desc id="desc">显示第10至40帧的最低高度，修正前两次下陷14.69852毫米，调整后均在容差内。</desc><rect width="1140" height="492" rx="20" fill="#101f29"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#f3f2e9">
+<text x="54" y="49" font-size="18" text-anchor="start" fill="#8ddcce">STARCARVE    /    VI     +     梁霁月   B05</text>
+<text x="54" y="97" font-size="34" text-anchor="start" fill="#faf6ea">最深的两次下陷，都在定格之间</text>
+<text x="722" y="54" font-size="22" text-anchor="start" fill="#ffac7c">调整前  8 帧越线</text>
+<text x="916" y="54" font-size="22" text-anchor="start" fill="#81e0ce">调整后  0 帧</text>
+<text x="722" y="96" font-size="18" text-anchor="start" fill="#c2d3dc">统计范围  121 帧     ·     判定线  −0.01 mm</text>
+<path stroke="#354d5a" stroke-width="1.5" d="M110 158.0 H1070"/>
+<text x="88" y="165.0" font-size="18" text-anchor="end" fill="#c2d3dc">0</text>
+<path stroke="#354d5a" stroke-width="1.5" d="M110 230.0 H1070"/>
+<text x="88" y="237.0" font-size="18" text-anchor="end" fill="#c2d3dc">-5</text>
+<path stroke="#354d5a" stroke-width="1.5" d="M110 302.0 H1070"/>
+<text x="88" y="309.0" font-size="18" text-anchor="end" fill="#c2d3dc">-10</text>
+<path stroke="#354d5a" stroke-width="1.5" d="M110 374.0 H1070"/>
+<text x="88" y="381.0" font-size="18" text-anchor="end" fill="#c2d3dc">-15</text>
+<path stroke="#516775" stroke-dasharray="4 5" d="M110 145 V386"/>
+<text x="110" y="415" font-size="18" text-anchor="middle" fill="#c2d3dc">F10</text>
+<path stroke="#516775" stroke-dasharray="4 5" d="M302 145 V386"/>
+<text x="302" y="415" font-size="18" text-anchor="middle" fill="#c2d3dc">F16</text>
+<path stroke="#516775" stroke-dasharray="4 5" d="M590 145 V386"/>
+<text x="590" y="415" font-size="18" text-anchor="middle" fill="#c2d3dc">F25</text>
+<path stroke="#516775" stroke-dasharray="4 5" d="M878 145 V386"/>
+<text x="878" y="415" font-size="18" text-anchor="middle" fill="#c2d3dc">F34</text>
+<path stroke="#516775" stroke-dasharray="4 5" d="M1070 145 V386"/>
+<text x="1070" y="415" font-size="18" text-anchor="middle" fill="#c2d3dc">F40</text>
+<polyline fill="none" stroke="#ffac7c" stroke-width="4" stroke-linejoin="round" points="110,158.000 142,158.000 174,158.000 206,158.000 238,197.996 270,291.824 302,369.659 334,340.717 366,158.000 398,158.000 430,158.000 462,158.000 494,158.000 526,158.000 558,158.000 590,158.000 622,158.000 654,158.000 686,158.000 718,158.000 750,158.000 782,158.000 814,158.000 846,340.717 878,369.659 910,291.824 942,197.996 974,158.000 1006,157.993 1038,157.993 1070,157.993"/>
+<polyline fill="none" stroke="#81e0ce" stroke-width="4" stroke-linejoin="round" points="110,158.000 142,158.000 174,158.000 206,158.000 238,158.000 270,158.000 302,158.000 334,158.000 366,158.000 398,158.000 430,158.000 462,158.000 494,158.000 526,158.000 558,158.000 590,158.000 622,158.000 654,158.000 686,158.000 718,158.000 750,158.000 782,158.000 814,158.000 846,158.000 878,158.000 910,158.000 942,158.000 974,158.000 1006,157.993 1038,157.993 1070,157.993"/>
+<circle cx="302" cy="369.659" r="6" fill="#ffac7c"/>
+<text x="389" y="333" font-size="19" text-anchor="middle" fill="#ffd4b7">−14.70</text>
+<circle cx="878" cy="369.659" r="6" fill="#ffac7c"/>
+<text x="791" y="333" font-size="19" text-anchor="middle" fill="#ffd4b7">−14.70</text>
+<text x="590" y="203" font-size="19" text-anchor="middle" fill="#b7ddd6">F25   左膝弯曲 90°</text>
+<text x="54" y="462" font-size="18" text-anchor="start" fill="#c2d3dc">纵轴为袜面最低高度（mm）     /     图示 F10 至 F40，折线连接逐帧读数，零附近的细节见 CSV。</text>
+</g></svg>
