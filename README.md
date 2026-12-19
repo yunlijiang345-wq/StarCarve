@@ -109,7 +109,7 @@ python guard_obj.py my-vase/pass-00.obj my-vase/pass-03.obj --mode carve --plan 
 
 | 正面原画 | L06 灰模 | L07 上色 | L08 细切 |
 | :---: | :---: | :---: | :---: |
-| [<img src="jiyue-reference.png" width="240" alt="梁霁月正面原画">](jiyue-reference.png) | [<img src="jiyue-L06.png" width="240" alt="L06 正面灰模">](jiyue-L06.png) | [<img src="jiyue-L07.png" width="240" alt="L07 上色版">](jiyue-L07.png) | [<img src="jiyue-L08.png" width="240" alt="L08 细切版">](jiyue-L08.png) |
+| [<img src="jiyue-reference.png" width="240" alt="梁霁月正面原画">](jiyue-reference.png) | [<img src="jiyue-L06.png" width="240" alt="L06 正面灰模">](jiyue-L06.png) | [<img src="jiyue-L07.png" width="240" alt="L07 正面上色版">](jiyue-L07.png) | [<img src="jiyue-L08.png" width="240" alt="L08 正面细切版">](jiyue-L08.png) |
 
 点击图片可放大。后三张使用相同的正面机位与灯光。**先比较 L06 和 L07**，脸部几何保持不变，颜色、眉睫和发型已经改变了观感。**再看 L07 和 L08**，从眼下沿颧骨看到下颌，原先宽而硬的转折被分散到更小的切面上。鼻翼旁仍有明显折痕。
 
