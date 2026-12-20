@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>读图尺 · 群星琢石</title><style>
+body{margin:3vw auto;padding:0 4vw;max-width:1100px;background:#f7f5ef;color:#164145;font:16px/1.65 system-ui}h1{font-family:serif}section{display:grid;grid-template-columns:minmax(260px,1fr) minmax(290px,1fr);gap:4vw}button,input{font:inherit;margin:4px 0;max-width:94%}button{border:1px solid #226466;color:#135456;background:white;border-radius:4px;cursor:pointer;padding:5px 14px}button:last-of-type{background:#174e51;color:white}canvas{width:100%;cursor:crosshair;background:#e0e9e6;border-radius:6px}p{margin:.45em 0}strong{color:#a44219}td,th{padding:4px 14px;border-bottom:1px solid #cbd6d0;text-align:left}small{letter-spacing:.17em}
+@media(max-width:700px){section{display:flex;flex-direction:column-reverse}canvas{width:auto;max-width:100%;max-height:60vh}}</style>
+<small>STARCARVE　 /　 BODY　 02</small><h1>给画中人量身</h1><section><div>
+<input type="file" id="file" accept="image/png,image/jpeg,image/webp"><p>取一张正面图，依次点发顶、下巴最低处。再点指尖、膝心等位置。图像只在本机读取。</p>
+<p><strong id="next">请先选图</strong></p>
+<label>下一处名称 <input id="name" placeholder="如左膝"></label><br>
+<label>一个头高（毫米，可空） <input type="number" min="0" id="mm" style="width:90px"></label>
+<p><button id="undo">撤销</button> <button id="clear">清空</button> <button id="save">导出 JSON</button></p>
+<table><thead><tr><th>位置</th><th>像素 Y</th><th>距顶点数</th><th>毫米</th></tr></thead><tbody id="rows"></tbody></table>
+<p>一个头高折为 100 点。只有在同一画面、相近景深下才宜比较。换算出的毫米是给模型定的尺寸，照片遮挡处应留空。</p></div>
+<div><canvas id="cv" width="560" height="680" aria-label="点选标志位置"></canvas></div></section>
+<script>
+const $=id=>document.getElementById(id),cv=$('cv'),ctx=cv.getContext('2d');let im=null,marks=[],data=[];
+function draw(){
+ data=[];$('rows').replaceChildren();if(!im)return;
+ ctx.drawImage(im,0,0);const s=Math.max(1,cv.width/510);
+ marks.forEach(({x,y,name},i)=>{
+ let pts=marks.length>1?100*(y-marks[0].y)/(marks[1].y-marks[0].y):null;
+ let mm=pts!==null&&+$('mm').value>0?pts*Number($('mm').value)/100:null;
+ data.push({name,x,y,pts,mm});let tr=$('rows').insertRow();
+ for(let val of [name,y,pts?.toFixed(2),mm?.toFixed(2)])tr.insertCell().textContent=val??'—';
+ ctx.fillStyle='#9d3719';ctx.fillRect(0,y,cv.width,s);ctx.beginPath();ctx.arc(x,y,s*4,0,Math.PI*2);ctx.fill();
+ ctx.font='bold '+s*14+'px sans-serif';let size=ctx.measureText(name).width+10*s;
+ let ty=Math.max(y-4*s,18*s);ctx.fillRect(0,ty-16*s,size,18*s);ctx.fillStyle='white';ctx.fillText(name,5*s,ty-2*s);
+ });$('next').textContent=['点发顶','点下巴最低处'][marks.length]||'在图上点下一处';$('name').disabled=marks.length<2;
+}
+$('file').onchange=async()=>{let file=$('file').files[0];if(!file)return;
+ let img=new Image(),src=URL.createObjectURL(file);img.src=src;
+ try{await img.decode();if(img.width*img.height>40000000)throw Error();
+ im=img;cv.width=im.width;cv.height=im.height;marks=[];draw()}
+ catch{$('next').textContent='请换用四千万像素以内的普通图片'}finally{URL.revokeObjectURL(src)}};
+cv.onclick=e=>{if(!im)return;let b=cv.getBoundingClientRect(),x=Math.floor((e.clientX-b.left)*cv.width/b.width),y=Math.floor((e.clientY-b.top)*cv.height/b.height);
+ if(marks.length===1&&y<=marks[0].y){$('next').textContent='下巴应低于发顶';return}
+ let name=['发顶','下巴'][marks.length]||$('name').value.trim()||'标记'+(marks.length-1);marks.push({x,y,name});$('name').value='';draw()};
+$('mm').oninput=draw;$('undo').onclick=()=>{marks.pop();draw()};$('clear').onclick=()=>{marks=[];draw()};
+$('save').onclick=()=>{if(data.length<2)return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({width:cv.width,height:cv.height,marks:data},null,2)],{type:'application/json'}));a.download='landmarks.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+</script></html>

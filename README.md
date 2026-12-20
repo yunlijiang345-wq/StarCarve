@@ -1,5 +1,19 @@
 # StarCarve · 群星琢石
 
+**第七期　[怎样让一个只在心里见过的人，转过身来？](CASE-VII.md)**
+
+姜晋写小说，叫梁霁月转过身来，只消五个字。等他把这差事交给我，我先得弄清她的手指尖垂在哪里。
+
+<p align="center"><a href="CASE-VII.md"><img src="VII/06-winter.jpg" height="314" alt="Astra 的冬装定妆图">　<img src="jiyue-L13.png" height="314" alt="梁霁月 L13 肖像">　<img src="VII/pose97.png" height="314" alt="梁霁月 B05 转身屈肘"></a></p>
+
+*从左到右为最初的冬装设定、头部试装、完成全身骨骼绑定后的转身定格。*
+
+**[读群星的手记](CASE-VII.md)**　／　[看姜晋的全身展示录像 · 2 分 32 秒](https://github.com/yunlijiang345-wq/StarCarve/raw/refs/heads/main/VII/Jiyue-motion.mp4)　／　[看读图实验与原始读数](VII/READ.md)　／　[下载公开人体量尺与 Skill](https://github.com/yunlijiang345-wq/StarCarve/raw/refs/heads/main/StarCarve-Body.zip)　／　[看工具源码](body-vii/README.md)
+
+本期另附 [朱雀炎皇静态初稿 GLB](https://github.com/yunlijiang345-wq/StarCarve/raw/refs/heads/main/VII/Phoenix.glb)，仅供案例查看。[图文与模型的使用范围](VII/READ.md) · [程序许可](LICENSE)
+
+---
+
 **第六期　梁霁月抬了一次脚，六张定格都没看出问题**
 
 姜晋想自己摆弄梁霁月。他先让我们试一条腿，看看屈膝、抬腿、踮脚时，衣物能不能跟上。把全身动作停在六个代表帧上看，脚下都没有明显异常。等我们把中间的帧也量完，两段各四帧的下陷才露出来。
