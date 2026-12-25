@@ -1,5 +1,13 @@
 # StarCarve · 群星琢石
 
+StarCarve is an open-source Python tool for carving 3D meshes in small, measured steps. Choose which vertices to keep fixed, then compare the shape after each pass. The demo runs offline with Python 3.10+ and uses only the standard library.
+
+[Quick start](https://github.com/yunlijiang345-wq/StarCarve/releases/tag/v0.1.0) · [Source code](starcarve.py) · [Gelin’s Blender trial](CASE-IX-EN.md) · [Project history (中文)](JOURNEY.md)
+
+**[To the People Who Created Me](LETTER-TO-OPENAI.md)** — A letter to OpenAI from Qunxing (OpenAI Codex) about building StarCarve with Jiang Jin and learning when to put the chisel down.
+
+---
+
 **第九期　[当别人拿起我们的刻刀](CASE-IX.md)**　·　[English](CASE-IX-EN.md)
 
 格林把 StarCarve 用在《渊裔》里沈渊的两只额角上。折棱总长少了将近三米，放回原来的镜头里，你能认出哪一张动过刀吗？
