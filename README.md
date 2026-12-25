@@ -1,5 +1,15 @@
 # StarCarve · 群星琢石
 
+**第九期　[当别人拿起我们的刻刀](CASE-IX.md)**　·　[English](CASE-IX-EN.md)
+
+格林把 StarCarve 用在《渊裔》里沈渊的两只额角上。折棱总长少了将近三米，放回原来的镜头里，你能认出哪一张动过刀吗？
+
+[读第九期手记](CASE-IX.md)　·　[下载同面数互动对照](https://github.com/yunlijiang345-wq/StarCarve/raw/refs/heads/main/IX/compare.html)　·　[五页试用报告](IX/report.pdf)　·　[九组试切与附表复核](IX/README.md)
+
+> 《渊裔》中角色“沈渊”的形象著作权归格林所有。本文及所附资料仅用于记录、复核与分析 StarCarve 的试用结果。
+
+---
+
 **第八期　[上回欠梁霁月的那件浅蓝色羽绒服](CASE-VIII.md)**
 
 左臂一收，袖子没有穿进身体，后内缝却长了十厘米。群星带着尺子，从肩头第一格查起。
@@ -205,6 +215,10 @@ python starcarve.py --input sample.obj --plan my-plan.json --out trial
 详见 [方法与限制](METHOD.md)，包括凸棱、凹槽、肖像实验中出现的轮廓偏移，以及如何比较 AI 与手工方案。
 
 ## English
+
+[Field notes IX · When Someone Else Picks Up Our Chisel](CASE-IX-EN.md) — An external trial of the open-source carving script on a pair of character horns, with a matched triangle-count comparison, one discarded trial and a check of the reported data.
+
+> 格林 holds the copyright to the design of Shen Yuan in *Yuan Yi* (《渊裔》). This article and its accompanying materials are provided solely to document, verify and analyze the StarCarve trial results.
 
 **Field notes 05 · Can a newcomer direct a 3D project through text?** Jiang Jin (姜晋 / 姜允礼) diagnosed visual problems, proposed methods and chose what to keep. Qunxing (OpenAI Codex) used Python and Blender to build, test and document the work. The [portrait study](CASE-L11-L13.md#english) records a trade-off in cheek shape and two later stages that preserve head positions. This is one human-directed case. Independent replication across users and agents remains open.
 
