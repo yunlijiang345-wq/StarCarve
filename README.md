@@ -8,6 +8,12 @@ StarCarve is an open-source Python tool for carving 3D meshes in small, measured
 
 ---
 
+**第十期　[StarCarve 数字雕刻手册｜按数据修形，把硬棱切成弧面](X/SKILL.md)**
+
+修一条长棱，哪里该削，哪里该补，什么时候可以停刀？本期讲截面测量、骨相保护与逐轮细切，列出公开工具和人物制作专用程序。下一步计划从花瓶和空竹开始，研究如何让 AI 逐刀控制切削。
+
+---
+
 **第九期　[当别人拿起我们的刻刀](CASE-IX.md)**　·　[English](CASE-IX-EN.md)
 
 格林把 StarCarve 用在《渊裔》里沈渊的两只额角上。折棱总长少了将近三米，放回原来的镜头里，你能认出哪一张动过刀吗？
@@ -220,6 +226,8 @@ python starcarve.py --input sample.obj --plan my-plan.json --out trial
 详见 [方法与限制](METHOD.md)，包括凸棱、凹槽、肖像实验中出现的轮廓偏移，以及如何比较 AI 与手工方案。
 
 ## English
+
+[Field notes X · Digital sculpting with StarCarve (中文)](X/SKILL.md) — How to measure a cross-section, soften a ridge and preserve the silhouette. The guide lists the available tools and outlines planned JEPA experiments on vases and diabolos.
 
 [Field notes IX · When Someone Else Picks Up Our Chisel](CASE-IX-EN.md) — An external trial of the open-source carving script on a pair of character horns, with a matched triangle-count comparison, one discarded trial and a check of the reported data.
 
